@@ -1,0 +1,4 @@
+scheme,top20_overlap,spearman_corr
+Balanced,20,1.0
+Genetics_Priority,17,0.9478
+Tractability_Priority,13,0.8736
